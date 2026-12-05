@@ -1,0 +1,9 @@
+# /Deluxe Hair & Beauty Salon F10/
+
+Canonical Origin: https://haseeb-demo.github.io/deluxe-hair-beauty-salon-f10
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/deluxe-hair-beauty-salon-f10/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/deluxe-hair-beauty-salon-f10/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/deluxe-hair-beauty-salon-f10/robots.txt): Crawler rules and permissions.
